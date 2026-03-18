@@ -2,7 +2,7 @@
 // Users
 INSERT INTO USERS (ID, USERNAME, PASSWORD, VERSION) VALUES (1, 'testuser', 'pa55word', 1);
 INSERT INTO USERS (ID, USERNAME, PASSWORD, VERSION) VALUES (2, 'testuser2', 'pa55word', 1);
-
+INSERT INTO USERS (ID, USERNAME, PASSWORD, VERSION) VALUES (3, 'edgeuser', 'pa55word', 1);
 
 // Performers
 INSERT INTO PERFORMERS (ID, NAME, IMAGE_NAME, GENRE, BLURB) VALUES (1, 'Pentatonix', 'performers/ptx.jpg', 'Acappella', 'Pentatonix (abbreviated PTX) is an American a cappella group from Arlington, Texas, consisting of vocalists Scott Hoying, Mitch Grassi, Kirstin Maldonado, Kevin Olusola, and Matt Sallee. Characterized by their pop-style arrangements with vocal harmonies, basslines, riffing, percussion, and beatboxing, they produce cover versions of modern pop works or Christmas songs, sometimes in the form of medleys, along with original material.');
@@ -17,7 +17,6 @@ INSERT INTO PERFORMERS (ID, NAME, IMAGE_NAME, GENRE, BLURB) VALUES (9, 'Robinson
 INSERT INTO PERFORMERS (ID, NAME, IMAGE_NAME, GENRE, BLURB) VALUES (10, 'Shawn Mendes', 'performers/shawnmendes.jpg', 'Pop', 'Shawn Peter Raul Mendes (born August 8, 1998) is a Canadian singer, songwriter and model. He gained a following in 2013, posting song covers on the video-sharing application Vine. The following year, he caught the attention of artist manager Andrew Gertler and Island Records A&R Ziggy Chareton, which led to him signing a deal with the record label. He has since released three studio albums, headlined three world tours, and received several awards.');
 INSERT INTO PERFORMERS (ID, NAME, IMAGE_NAME, GENRE, BLURB) VALUES (11, 'Ruel', 'performers/ruel.jpg', 'Pop', 'Ruel Vincent Van Dijk (born 29 October 2002), known mononymously as Ruel (pronounced "Rool", after the Dutch name "Roelof"), is an Australian singer-songwriter from Sydney, best known for his singles "Don''t Tell Me" and "Younger". At the ARIA Music Awards of 2018 he won the award for Breakthrough Artist for his single "Dazed & Confused".');
 
-
 // Concerts
 INSERT INTO CONCERTS (ID, TITLE, IMAGE_NAME, BLURB) VALUES (1, 'PTX: The World Tour', 'concerts/ptx.jpg', 'Three-time Grammy Award-winning and US multi-platinum-selling group, PENTATONIX, bring their phenomenal vocal talents to New Zealand this summer in what will be their second only visit.');
 INSERT INTO CONCERTS (ID, TITLE, IMAGE_NAME, BLURB) VALUES (2, 'Fleetwood Mac', 'concerts/fleetwoodmac.jpg', 'Legendary, GRAMMY-award winning band Fleetwood Mac are heading back to Auckland for four shows this September (Thursday 12 September, Saturday 14 September, Monday 16 September, and Thursday 19 September).');
@@ -27,7 +26,7 @@ INSERT INTO CONCERTS (ID, TITLE, IMAGE_NAME, BLURB) VALUES (5, 'KISS: End of the
 INSERT INTO CONCERTS (ID, TITLE, IMAGE_NAME, BLURB) VALUES (6, 'Khalid: Free Spirit Tour', 'concerts/khalid.jpg', '21-year old superstar Khalid is heading back to New Zealand shores for his Free Spirit Tour. There''s no better time for fans down under to experience the El Paso singer''s magic.');
 INSERT INTO CONCERTS (ID, TITLE, IMAGE_NAME, BLURB) VALUES (7, 'Little Mix: LM5 Tour', 'concerts/littlemix.jpg', 'The world''s biggest girl band, Little Mix have added an Auckland show to their five date Australian "LM5 - The Tour" this December.');
 INSERT INTO CONCERTS (ID, TITLE, IMAGE_NAME, BLURB) VALUES (8, 'Shawn Mendes, with special guest Ruel', 'concerts/shawnmendes.jpg', 'Shawn Mendes will bring his wildly-anticipated world tour to New Zealand in 2019, touring in support of his new self-titled third album.');
-
+INSERT INTO CONCERTS (ID, TITLE, IMAGE_NAME, BLURB) VALUES (9, 'Indie Fusion Night', 'concerts/indie.jpg', 'A mix of indie and experimental artists.');
 
 // Concert dates
 INSERT INTO CONCERT_DATES (CONCERT_ID, DATE) VALUES (1, '2020-02-15 20:00:00');
@@ -43,7 +42,8 @@ INSERT INTO CONCERT_DATES (CONCERT_ID, DATE) VALUES (6, '2019-11-20 20:00:00');
 INSERT INTO CONCERT_DATES (CONCERT_ID, DATE) VALUES (6, '2019-11-21 20:00:00');
 INSERT INTO CONCERT_DATES (CONCERT_ID, DATE) VALUES (7, '2019-12-19 20:00:00');
 INSERT INTO CONCERT_DATES (CONCERT_ID, DATE) VALUES (8, '2019-11-09 20:00:00');
-
+INSERT INTO CONCERT_DATES (CONCERT_ID, DATE) VALUES (9, '2020-03-01 20:00:00');
+INSERT INTO CONCERT_DATES (CONCERT_ID, DATE) VALUES (9, '2020-03-02 20:00:00');
 
 // Concert performers
 INSERT INTO CONCERT_PERFORMER (CONCERT_ID, PERFORMER_ID) VALUES (1, 1);
@@ -57,3 +57,5 @@ INSERT INTO CONCERT_PERFORMER (CONCERT_ID, PERFORMER_ID) VALUES (7, 8);
 INSERT INTO CONCERT_PERFORMER (CONCERT_ID, PERFORMER_ID) VALUES (7, 9);
 INSERT INTO CONCERT_PERFORMER (CONCERT_ID, PERFORMER_ID) VALUES (8, 10);
 INSERT INTO CONCERT_PERFORMER (CONCERT_ID, PERFORMER_ID) VALUES (8, 11);
+INSERT INTO CONCERT_PERFORMER (CONCERT_ID, PERFORMER_ID) VALUES (9, 3);
+INSERT INTO CONCERT_PERFORMER (CONCERT_ID, PERFORMER_ID) VALUES (9, 7);
