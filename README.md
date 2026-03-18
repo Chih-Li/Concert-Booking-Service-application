@@ -172,7 +172,7 @@ Assessment and submission
 #### Submission
 
 The marking of this lab will mainly be based on your team repository as of
-**Monday May 12 0900hrs**. 
+**Canvas deadline**. 
 
 The submission for this project will follow the same final step as for labs, which means you will be creating a **"submission"** branch and push your final code to that branch for submission. Note that as for labs this must be done once you are fully satisfied with your code and have successfully tested your code locally. Again, **only 3 attempts** for pushing to "submission" branch are allowed. After you have finished all exercises and pushed the code to the repository on Github, please check if the execution of `Github classroom workflow` runs successfully without any test fails.
 
