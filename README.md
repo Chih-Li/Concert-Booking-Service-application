@@ -36,23 +36,23 @@ Points to consider
 ----------
 To evaluate your understanding of the key concepts applied in this project, consider the following:
 
-1. **Scalability:**
+- **Scalability:**
    What steps have you taken to improve the scalability of your web service?
 
-2. **Data Fetching Strategies:**
+- **Data Fetching Strategies:**
    Identify the implicit and explicit uses of lazy loading and eager fetching within your system. Why are these choices appropriate for this particular application?
 
-3. **Concurrency Handling:**
+- **Concurrency Handling:**
    What measures have you implemented to prevent issues arising from concurrent access, such as double-bookings?
 
-4. **Extensibility:**
+- **Extensibility:**
    How would you extend your web service to support the following features?
 
    * Different ticket pricing for each concert (currently, ticket prices are uniform)
    * Multiple venues (currently, all concerts are assumed to take place in a single venue with a fixed seating layout)
    * “Held” seats, where selected seats are temporarily reserved during the payment process and released if payment is cancelled or times out
 
-5. **Security and Access Control:**
+- **Security and Access Control:**
    How does your system ensure that only authenticated users can perform restricted actions (such as making reservations), while also preventing users from accessing or modifying other users’ data?
 
 Resources
