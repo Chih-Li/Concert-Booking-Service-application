@@ -34,22 +34,26 @@ Create a document named `Organisation.md` containing the following details:
 
 Points to consider
 ----------
+To evaluate your understanding of the key concepts applied in this project, consider the following:
 
-To check your understanding of the various concepts used in this project, you should consider the following:
+1. **Scalability:**
+   What steps have you taken to improve the scalability of your web service?
 
-1. How have you made an effort to improve the *scalability* of your web service?
+2. **Data Fetching Strategies:**
+   Identify the implicit and explicit uses of lazy loading and eager fetching within your system. Why are these choices appropriate for this particular application?
 
-2. What (implicit and explicit) uses of *lazy loading* and *eager fetching* are used within your web service. Why those uses are appropriate in the context of this web service? 
+3. **Concurrency Handling:**
+   What measures have you implemented to prevent issues arising from concurrent access, such as double-bookings?
 
-3. How have you made an effort to remove the possibility of issues arising from concurrent access, such as double-bookings?
+4. **Extensibility:**
+   How would you extend your web service to support the following features?
 
-4. How would you extend your web service to add support for the following new features?:
+   * Different ticket pricing for each concert (currently, ticket prices are uniform)
+   * Multiple venues (currently, all concerts are assumed to take place in a single venue with a fixed seating layout)
+   * “Held” seats, where selected seats are temporarily reserved during the payment process and released if payment is cancelled or times out
 
-   - Support for different ticket prices per concert (currently ticket prices are identical for each concert)
-
-   - Support for multiple venues (currently all concerts are assumed to be at the same venue with an identical seat layout)
-   
-   - Support for "held" seats (where, after a user selects their seats, they are reserved for a period of time to allow the user time to pay. If the user cancels payment, or the time period elapses, the seats are automatically released, able to be booked again by other users).
+5. **Security and Access Control:**
+   How does your system ensure that only authenticated users can perform restricted actions (such as making reservations), while also preventing users from accessing or modifying other users’ data?
 
 Resources
 ----------
