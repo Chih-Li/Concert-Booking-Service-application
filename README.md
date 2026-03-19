@@ -1,7 +1,7 @@
 Project - A Concert Booking Service
 ==========
 
-The aim of this project is to build a Web service for concert booking. 
+The aim of this project is to build a web service for concert booking. 
 
 System description
 ----------
