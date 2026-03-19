@@ -199,20 +199,17 @@ This project is worth **30%** of your final grade. It is marked out of **80 mark
   contributed to the project in a substantial and collaborative way. This will be assessed by examining the **code, commit logs, Organization.md, comments recorded in GitHub Issues and other
 information associated with your team repository**. If we find little to no evidence of individual contributions and team communication, marks will be deducted for this component accordingly.
 
-    We expect to see non-trivial commits, with meaningful commit
-    messages. Different team members will do different things and different
-    times, but we will be looking for evidence that there was communication, cooperation and
-    collaboration. The suggested evidence for this remains at the least same as previous labs. 
+    We expect to see non-trivial commits, with meaningful commit messages. Different team members will do different things and different times, but we will be looking for evidence that there was communication, cooperation and collaboration. The suggested evidence for this remains at the least same as previous labs. 
 
     **All members of the team will get the same mark for the project, unless one or more members have clearly not contributed enough towards the project.** As mentioned earlier, it will be each team member's responsibility to convince the markers about their contributions toward the project. If you are facing any team issues, talk to the members involved and/or to the lab tutors during the lab sessions. Remember there is a project help lab session throughout Week 6 and Week 7 too. Week01Lab Risk Assessment and Mitigation processes will help you in deciding about when to escalate your team issue to the teaching team. If you decide to escalate your team issue, you must do it well before the final project deadline (at least 6 working days). 
 
     If no `Organisation.md` file is provided, or it does not contain the relevant information, then a mark of **zero** will be given for the team component.
 
-    **You must form/register/join a Github team by 28 March 17:00hrs (same as Week04Lab).** Otherwise, **10 marks** will be deducted from the Teamwork marks.
+    **You must form/register/join a Github team as per Canvas team formation deadline.** Otherwise, **10 marks** will be deducted from the Teamwork marks.
   
   **Well started is half done! As a good starting point, enter your initial team discussion via GitHub Issues early on in the Project**. Some examples of this evidence could be: who does what, by when you plan to finish the exercises, constraints, planning notes, etc.
 
-  **At the start if Week 7, we will be contacting your team for a Project Progress report, to be filled only by the team leaders**. A penalty of **10 marks** will applicable to teams not submitting the Progress Report (via Google form -- will be supplied later) before **29 April 17:00 hrs NZ time**.
+  **At the start if Week 7, we will be contacting your team for a Project Progress report, to be filled only by the team leaders**. A penalty of **10 marks** will applicable to teams not submitting the Progress Report (via Google form on Canvas) as per **See Canvas Project Progress Report deadline**.
 
     **Note that your team (one of the team members to push on behalf of the team) must NOT push to the "submission" branch on remote (GitHub repo) more than 3 times**. Executing workflows incurs cost, and you must make sure you do not violate this rule while making your submissions. **Violating this rule will bring penalties too**. To be safe, never push to submission branch unless you have fully tested your final code. See details in previous lab descriptions.
     
@@ -224,6 +221,7 @@ information associated with your team repository**. If we find little to no evid
     - One or more members have schedule issues and so cannot work together on the project. Plan your schedule well in advance (Week 4).
     - Others??
     - **Regularly revisit your Week01Lab Risk Planning, Monitoring and Mitigation strategies, and work diligently to prevent risks becoming issues.**
+    - Revisit **general feedback** and individual feedback provided for previous labs.
 
 Appendix: The client webapp.
 ----------
