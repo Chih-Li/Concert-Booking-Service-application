@@ -5,18 +5,17 @@ The aim of this project is to build a Web service for concert booking.
 
 System description
 ----------
-A booking service is required for a small venue, with a capacity of 120 seats. The venue's seats are classified into three price bands, Silver, Gold and Platinum. A concert may run on multiple dates, and each concert has at least one performer. Additionally, a performer may feature in multiple concerts.
+A booking system is required for a small venue with a seating capacity of 120. The seats are divided into three pricing categories: Silver, Gold, and Platinum. Concerts may be scheduled across multiple dates, with each concert featuring at least one performer. Performers may participate in multiple concerts.
 
-The service is to allow clients to retrieve information about concerts and performers, to make and enquire about seats and reservations, and to authenticate users.
+The system should enable users to view information about concerts and performers, check seat availability, make reservations, and authenticate themselves.
 
-When making a reservation, clients may enquire about available seats. They should be informed of any unbooked seats, along with their pricing. Clients may select any number of seats to book. When making a reservation request, double-bookings are not permitted. Only one client should be allowed to book a given seat for a given concert on a given date. Clients may not make partial bookings - either *all* of a client's selected seats are booked, or *none* of them are.
+Users must be able to enquire about available seats before making a reservation. The system should display all unreserved seats along with their respective pricing tiers. Users may select multiple seats in a single booking request; however, double-booking must be prevented. A seat can only be reserved by one user for a specific concert and date. Additionally, partial bookings are not allowed—either all selected seats are successfully reserved, or the entire booking request is rejected.
 
-Clients may view concert and performer information, and enquire about available seating, whether or not they are authenticated. When authenticated, clients gain the ability to make reservations, and to view their own reservations. Clients should never be able to view the reservation information for other guests.
+Access to concert details, performer information, and seat availability should be available to all users, regardless of authentication status. However, only authenticated users are permitted to make reservations and view their own bookings. Users must not have access to reservation details belonging to others.
 
-In addition, clients should be able to subscribe to information regarding concert bookings. Specifically, they should be able to subscribe to "watch" one or more concerts / dates, and be notified when those concerts / dates are about to sell out.
+The system should also support a subscription feature, allowing users to monitor specific concerts or dates. Subscribed users should receive notifications when selected events are nearing full capacity.
 
-A particular quality attribute that the service must satisfy is scalability. It is expected that the service will experience high load when concert tickets go on sale. 
-
+Finally, the system must be designed with _scalability_ in mind, as it is expected to handle high traffic volumes, particularly when tickets for concerts are released.
 
 Tasks
 ----------
