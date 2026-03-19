@@ -28,9 +28,9 @@ Develop a JAX-RS Web service that exposes the required functionality. In develop
 #### 3) Document some design choices and the organisation of your team
 Create a document named `Organisation.md` containing the following details:
 
-- Provide a summary outlining each team member’s contributions and how the team coordinated their work. For instance, the team may have collaboratively designed the domain model, while only one member implemented it. In such cases, commit history may reflect contributions from a single individual, making it unclear whether others were involved. A brief explanation in Organisation.md should clarify this. This can be written as a few sentences per member, or a simple statement such as “all members contributed equally,” provided the commit history supports this claim.
-- Include a brief explanation (2–3 sentences) describing the approach used to reduce the likelihood of concurrency-related errors during program execution.
-- Also, provide a short description (2–3 sentences) outlining how the domain model is structured.
+- a summary outlining each team member’s contributions and how the team coordinated their work. For instance, the team may have collaboratively designed the domain model, while only one member implemented it. In such cases, commit history may reflect contributions from a single individual, making it unclear whether others were involved. A brief explanation in Organisation.md should clarify this. This can be written as a few sentences per member, or a simple statement such as “all members contributed equally,” provided the commit history supports this claim.
+- a brief explanation (2–3 sentences) describing the approach used to reduce the likelihood of concurrency-related errors during program execution.
+- a short description (2–3 sentences) outlining how the domain model is structured.
 
 Points to consider
 ----------
