@@ -32,6 +32,17 @@ public class ConcertResource {
 			em.close();
 		}
 		
+		// Authenticated user end-point to reserve tickets (PESSIMESTIC_WRITE)
+		// End point to check avail seats FOR a specific concert - all users (PESSIMESTIC_WRITE // Optimistic lock)
+		// allow authenticated users to subscribe
+		// Async function to calculate capacity warning, called per reservation
+		// AUTH users to view their own reservations
+		// End point for users to log in to BECOME authenticated
+		
+		
+		
+		
+		
 	}
 
     // TODO Implement this.
